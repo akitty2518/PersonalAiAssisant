@@ -1,4 +1,3 @@
-// dummyMessages.ts
 export const dummyMessages = [
   {
     messageId: "1",
@@ -35,5 +34,17 @@ export const dummyMessages = [
     isBot: true,
     message: "It’s sunny and around 28°C 🌞",
     timeStamp: new Date("2025-10-08T10:03:00"),
+  },
+  {
+    messageId: "7",
+    isBot: false,
+    message: "That’s great! Have a nice day! 👋",
+    timeStamp: new Date("2025-10-08T10:03:30"),
+  },
+  {
+    messageId: "8",
+    isBot: true,
+    message: "You too! Have a nice day! 👋",
+    timeStamp: new Date("2025-10-08T10:04:00"),
   },
 ];

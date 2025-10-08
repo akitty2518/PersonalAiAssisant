@@ -97,6 +97,8 @@ const ChatWindow: React.FC<ChatWindowProps> = ({
               flexDirection: "column",
               overflowY: "auto",
               overflowX: "hidden",
+            //   border: "1px solid",
+              mt: 7
             }}
           >
             {messages.map((msg) => (
@@ -118,7 +120,7 @@ const ChatWindow: React.FC<ChatWindowProps> = ({
           width="100%"
           bgcolor={theme.palette.mode === "dark" ? "#0F111A" : "#F5F5F5"}
         //   pt={1}
-        mb={5}
+        mb={2}
         sx={{ backdropFilter: "blur(10px)", }}
         
         >

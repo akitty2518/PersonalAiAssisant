@@ -42,7 +42,11 @@ const ChatInput: React.FC<ChatInputProps> = ({ onSend }) => {
           },
         }}
       />
-      <IconButton onClick={handleSend} color="primary" sx={{ ml: 1 }}>
+      <IconButton
+        onClick={handleSend}
+        color={theme.palette.mode === "dark" ? "secondary" : "primary"}
+        sx={{ ml: 1 }}
+      >
         <SendIcon />
       </IconButton>
     </Box>

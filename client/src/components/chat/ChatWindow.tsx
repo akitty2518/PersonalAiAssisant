@@ -1,7 +1,7 @@
 // src/components/chat/ChatWindow.tsx
 import React, { useRef, useEffect, useState } from "react";
 import { Box,Typography, useTheme } from "@mui/material";
-import ChatInput from "./ChatInput";
+import ChatInput from "./ChatInputt";
 import Message from "./Message";
 import { io, Socket } from "socket.io-client";
 import SmartToyIcon from "@mui/icons-material/SmartToy";

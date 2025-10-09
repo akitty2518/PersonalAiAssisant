@@ -31,7 +31,7 @@ const ChatWindow: React.FC<ChatWindowProps> = ({ conversationId }) => {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [isThinking, setIsThinking] = useState(false);
 
-  // 🔹 Load chat history from localStorage
+  // 🔹 Load chat history from localStorage asdf
   useEffect(() => {
     const stored = localStorage.getItem(LOCAL_KEY);
     if (stored) {
